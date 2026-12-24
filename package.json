@@ -1,0 +1,22 @@
+{
+  "license": "0BSD",
+  "main": "index.js",
+  "dependencies": {
+    "expo": "~58.1.5",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "expo-image-picker": "~58.0.10",
+    "@expo/vector-icons": "^15.0.2",
+    "@opentelemetry/api": "^1.0.0",
+    "react-native-paper": "4.9.2",
+    "@supabase/supabase-js": "^2.49.1"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
