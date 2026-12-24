@@ -16,7 +16,7 @@ const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 const SERVER_URL = 'https://jolly-mouse-b29d.aquinokelvin75.workers.dev';
 
 // LOGO: archivo dentro de la carpeta assets
-const LOVIX_LOGO = require('./assets/lovix-logo.png');
+const LOVIX_LOGO = require('./lovix-logo.png');
 
 export default function App() {
   const [screen, setScreen] = useState('login');
